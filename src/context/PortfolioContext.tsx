@@ -71,8 +71,8 @@ const defaultData: PortfolioData = {
   aboutITText2: "From architecting ERP solutions and developing custom technical report systems to configuring IVMS biometrics, Zendesk ticketing, and Helpdesk workflows, I deliver exceptional remote technical support, hardware/software troubleshooting, and high-performance IT solutions.",
   aboutVAText1: "I am a versatile Executive Virtual Assistant, Content Creator, and E-commerce Specialist. I help international clients, businesses, and brands in Norway, the US, and the Philippines streamline administrative tasks, expand online reach, and boost revenue across TikTok, YouTube, Shopify, Etsy, and eBay.",
   aboutVAText2: "My expertise spans Social Media Management, Graphic Design (brochures, logos, T-shirt designs), Video Editing (TikTok/YouTube content), workflow automations (Zapier, ChatGPT & Google Sheets AI prompts, Dropbox), content scheduling, SEO, and e-commerce product listings.",
-  email: "erwinrillorta.0330@gmail.com",
-  phone: "09673025852",
+  email: "erwin.rillorta.0330@gmail.com",
+  phone: "+63 967 302 5852",
   location: "Mangaldan, Pangasinan, Philippines",
   portfolioUrl: "https://drive.google.com/drive/folders/1A8SuUnqbIZxGXgNMAYT1CSUqX7axHxKK",
   education: {
@@ -80,7 +80,7 @@ const defaultData: PortfolioData = {
       school: "Universidad de Dagupan",
       degree: "Bachelor of Science in Information Technology",
       location: "Dagupan City, Pangasinan",
-      years: "2019 - 2024"
+      years: "2019 - 2023"
     },
     secondary: {
       school: "Mangaldan National High School",
@@ -90,7 +90,7 @@ const defaultData: PortfolioData = {
   },
   achievements: [
     "Hackathon 2020 Champion",
-    "Dean's Lister 2021",
+    "Dean's Lister (2021, 2022)",
     "NetAcad Passer (Cybersecurity)",
     "NetAcad CCNA Passer"
   ],
@@ -124,27 +124,56 @@ const defaultData: PortfolioData = {
   ],
   experiences: [
     {
-      role: "Project Manager & Senior ERP Developer",
+      role: "Project Manager",
       company: "Vertex Technology Corporation",
-      location: "Philippines",
-      date: "April 2025 – September 2026",
+      location: "Bonuan Gueset, Dagupan City, Philippines",
+      date: "April 2026 – September 2026",
       category: "IT",
       description: [
-        "Lead developer for enterprise ERP modules (Sales, Purchasing, Serialized Tracking, RFID Integration).",
-        "Architected scalable web modules using Next.js, React, TypeScript, PHP Laravel, and MySQL databases."
+        "Lead a team of developers in the end-to-end development of core custom ERP modules, including physical inventory, sales orders, purchasing, serialized tracking, and RFID product integration.",
+        "Manage multiple concurrent software projects utilizing Agile and Scrum methodologies across the full Software Development Life Cycle (SDLC).",
+        "Oversee database architecture, UI/UX implementation, and comprehensive end-to-end testing to ensure seamless system functionality, high performance, and successful deployment.",
+        "Utilize ClickUp and various CRM tools to track project milestones, manage strict resource deadlines, and facilitate cross-functional team collaboration."
+      ]
+    },
+    {
+      role: "Senior Full Stack Web Developer",
+      company: "Vertex Technology Corporation",
+      location: "Bonuan Gueset, Dagupan City, Philippines",
+      date: "July 2025 – May 2026",
+      category: "IT",
+      description: [
+        "Architected and developed a custom ERP system encompassing Sales, Inventory, Finance, HR, Attendance, and Service Operations.",
+        "Built scalable ERP web modules using Next.js, React, and TypeScript for Purchase Orders (PO), Accounts Payable (AP), expenses, inventory, and comprehensive dashboards.",
+        "Designed and optimized MySQL databases utilizing normalized schemas, indexes, and relational integrity to ensure high performance and data security.",
+        "Developed and integrated RESTful APIs using PHP and Laravel, ensuring seamless communication across various system components.",
+        "Implemented Directus CMS for flexible data management and deployed web applications on production and shared hosting environments.",
+        "Created financial and operational reports (AP aging, VAT/EWT, stock movement) and built responsive, reusable UI components using Tailwind CSS."
+      ]
+    },
+    {
+      role: "Technical Support Representative (GoodWe Account)",
+      company: "Brandlink PH",
+      location: "Baguio, Benguet, Philippines",
+      date: "March 2025 – July 2025",
+      category: "IT",
+      description: [
+        "Resolved technical inquiries related to GoodWe solar inverters utilizing the SEMS Portal, IoT Management Platform, and GoodWe Management Platform.",
+        "Managed and tracked support tickets via Zendesk, ensuring timely and accurate resolution of customer issues.",
+        "Guided customers through Wi-Fi configurations using the SolarGo App and Web UI, and successfully troubleshot Wi-Fi 1.0 and 2.0 modules.",
+        "Assisted with post-setup checks, firmware updates, and remote monitoring while coordinating effectively with internal teams."
       ]
     },
     {
       role: "IT Specialist",
       company: "Green Marine",
       location: "Metairie, LA, USA",
-      date: "August 2024 – April 2025",
+      date: "February 2024 – March 2025",
       category: "IT",
       description: [
-        "Configured and customized various core modules within the Odoo Framework (Helpdesk, CRM, Contacts, Website).",
-        "Conducted in-depth product research and handled bulk product imports.",
-        "Customized CRM workflows and Helpdesk ticketing systems for streamlined support.",
-        "Maintained and updated contact databases and website content.",
+        "Configured and customized core business modules within the Odoo Framework, including Helpdesk, CRM, Contacts, and Website.",
+        "Tailored CRM workflows and Helpdesk ticketing systems to align with company requirements and improve customer response times.",
+        "Conducted product research, handled large-scale product imports, and maintained accurate contact databases and website content.",
         "Funnel Builder: Created and designed E-commerce Websites for the company."
       ]
     },
@@ -409,7 +438,7 @@ const PortfolioContext = createContext<PortfolioContextType | undefined>(undefin
 export function PortfolioProvider({ children }: { children: ReactNode }) {
   const [data, setData] = useState<PortfolioData>(() => {
     if (typeof window === 'undefined') return defaultData;
-    const saved = localStorage.getItem('portfolio-data-v3');
+    const saved = localStorage.getItem('portfolio-data-v4');
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
@@ -421,6 +450,7 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
       // Clear legacy cache keys
       localStorage.removeItem('portfolio-data');
       localStorage.removeItem('portfolio-data-v2');
+      localStorage.removeItem('portfolio-data-v3');
     }
     return defaultData;
   });
@@ -435,12 +465,14 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
   const updateData = (newData: Partial<PortfolioData>) => {
     const updated = { ...data, ...newData };
     setData(updated);
-    localStorage.setItem('portfolio-data-v3', JSON.stringify(updated));
+    localStorage.setItem('portfolio-data-v4', JSON.stringify(updated));
   };
 
   const resetData = () => {
     setData(defaultData);
+    localStorage.removeItem('portfolio-data-v4');
     localStorage.removeItem('portfolio-data-v3');
+    localStorage.removeItem('portfolio-data-v2');
     localStorage.removeItem('portfolio-data');
   };
 

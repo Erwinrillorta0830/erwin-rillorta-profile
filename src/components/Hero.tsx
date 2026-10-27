@@ -160,13 +160,13 @@ export default function Hero() {
             transition={{ duration: 1, delay: 1 }}
             className="mt-16 flex items-center justify-center lg:justify-start gap-6"
           >
-            <a href="#" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-400 hover:border-blue-500/50 transition-colors shadow-xl">
+            <a href="https://github.com/Erwinrillorta0830" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-400 hover:border-blue-500/50 transition-colors shadow-xl">
               <GithubIcon />
             </a>
-            <a href="#" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-slate-200 hover:border-slate-500/50 transition-colors shadow-xl">
+            <a href="https://www.linkedin.com/in/erwin-rillorta-b6b3b01a5" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-slate-200 hover:border-slate-500/50 transition-colors shadow-xl">
               <LinkedinIcon />
             </a>
-            <a href="#" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-slate-200 hover:border-slate-500/50 transition-colors shadow-xl">
+            <a href={`mailto:${data.email}`} aria-label="Send Email" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-slate-200 hover:border-slate-500/50 transition-colors shadow-xl">
               <Mail size={20} />
             </a>
           </motion.div>

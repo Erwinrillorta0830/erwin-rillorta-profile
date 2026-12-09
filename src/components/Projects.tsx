@@ -11,8 +11,8 @@ import { ProjectVectorGraphics } from './ui/ProjectVectorGraphics';
 
 export default function Projects() {
   const { data } = usePortfolio();
-  // Overview highlights 3 projects on the homepage
-  const featuredProjects = data.projects.slice(0, 3);
+  // Show up to three projects selected in the project editor.
+  const featuredProjects = data.projects.filter(project => project.featured).slice(0, 3);
 
   return (
     <section id="projects" className="relative py-24 overflow-hidden">
@@ -51,7 +51,7 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14">
           {featuredProjects.map((project, index) => (
             <motion.div 
-              key={project.title} 
+              key={`${project.title}-${index}`}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}

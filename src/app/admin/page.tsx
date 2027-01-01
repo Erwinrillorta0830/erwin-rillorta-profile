@@ -22,6 +22,8 @@ const vectorTypes: NonNullable<Project['vectorType']>[] = [
   'vos-sync',
   'industrial-distribution',
   'mmpa-erp',
+  'ai-intelligence',
+  'talent-intelligence',
 ];
 
 const inputClassName =

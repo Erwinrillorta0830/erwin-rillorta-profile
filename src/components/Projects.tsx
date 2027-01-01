@@ -34,7 +34,7 @@ export default function Projects() {
               </h2>
             </div>
             <p className="text-slate-400 font-medium max-w-2xl mt-4 leading-relaxed text-sm md:text-base">
-              Overview of custom enterprise ERP systems, physical serial audit platforms, financial authorization queues, and inventory logistics solutions.
+              Overview of enterprise ERP systems, field operations platforms, inventory logistics, AI automation workflows, and talent intelligence applications.
             </p>
           </div>
 
@@ -123,10 +123,10 @@ export default function Projects() {
         <div className="p-8 rounded-3xl bg-gradient-to-r from-blue-950/40 via-slate-900/60 to-cyan-950/40 border border-blue-500/20 text-center flex flex-col md:flex-row items-center justify-between gap-6 backdrop-blur-xl">
           <div className="text-left">
             <h4 className="text-xl font-black italic uppercase tracking-tight text-white mb-1">
-              Explore All 5 Enterprise ERP Modules
+              Explore the Full Project Portfolio
             </h4>
             <p className="text-slate-400 text-xs font-medium">
-              Inspect VOS-WEB Control Center, Physical Serial Audit, Cylinder Logistics, Financial Memo Approvals & Transmittals.
+              Inspect enterprise systems, AI automation architecture, recruitment intelligence workflows, field operations, and inventory logistics.
             </p>
           </div>
 

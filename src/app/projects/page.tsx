@@ -16,7 +16,7 @@ export default function ProjectsPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeModalProject, setActiveModalProject] = useState<Project | null>(null);
 
-  const categories = ['All', 'ERP Systems', 'Operations & Field', 'Cloud & Sync'];
+  const categories = ['All', 'ERP Systems', 'Operations & Field', 'Cloud & Sync', 'AI & Automation', 'Talent Intelligence'];
 
   const filteredProjects = data.projects.filter(project => {
     const matchesSearch = project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -68,7 +68,7 @@ export default function ProjectsPage() {
             </h1>
             
             <p className="text-slate-400 font-medium max-w-3xl text-sm md:text-base leading-relaxed">
-              Explore vector schematics, architecture blueprints, and modular features of my custom enterprise resource planning (ERP) platforms, field management suites, real-time sync engines, and industrial logistics systems.
+              Explore architecture blueprints and modular features across enterprise resource planning platforms, field management suites, industrial logistics systems, AI automation workflows, and talent intelligence applications.
             </p>
           </div>
 

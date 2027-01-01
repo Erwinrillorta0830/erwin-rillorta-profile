@@ -46,7 +46,7 @@ export default function About() {
                 }`}>Erwin Rillorta</span>
               </h2>
               <p className="text-slate-400 text-xs font-mono tracking-widest uppercase mt-1">
-                Dual Expertise // IT Specialist & Virtual Assistant
+                Full Stack Engineering // AI & Automation
               </p>
             </div>
           </div>
@@ -174,15 +174,15 @@ export default function About() {
                             <Server className="w-3.5 h-3.5" /> IT & Systems
                           </h4>
                           <p className="text-xs text-slate-400">
-                            BS IT Graduate, Odoo Framework, MySQL, Network (CCNA certified), System Architecture & Remote IT Support.
+                            Full-stack development with Next.js, React, TypeScript, Node.js, Python, PHP, REST APIs, PostgreSQL/Supabase, and cloud deployment.
                           </p>
                         </div>
                         <div className="p-4 rounded-xl bg-purple-950/30 border border-purple-500/20">
                           <h4 className="text-xs font-mono font-bold text-purple-400 uppercase mb-1 flex items-center gap-2">
-                            <Sparkles className="w-3.5 h-3.5" /> Freelance & VA
+                            <Sparkles className="w-3.5 h-3.5" /> Automation & Delivery
                           </h4>
                           <p className="text-xs text-slate-400">
-                            Executive VA, TikTok & YouTube SMM/Editing, Shopify/Etsy/eBay E-commerce, Zapier & AI Automations.
+                            AI-assisted development, Gemini/OpenAI/Claude integrations, AI transcription, Inngest, Apify, Zapier, webhooks, and third-party API automation.
                           </p>
                         </div>
                       </div>

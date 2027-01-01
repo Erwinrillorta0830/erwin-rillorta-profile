@@ -18,7 +18,7 @@ export interface Project {
   liveUrl: string;
   githubUrl: string;
   category?: string;
-  vectorType?: 'divi-erp' | 'field-management' | 'vos-sync' | 'industrial-distribution' | 'mmpa-erp';
+  vectorType?: 'divi-erp' | 'field-management' | 'vos-sync' | 'industrial-distribution' | 'mmpa-erp' | 'ai-intelligence' | 'talent-intelligence';
   imageUrl?: string;
   images?: string[];
   metrics?: string[];
@@ -64,11 +64,11 @@ export interface PortfolioData {
 }
 
 const defaultData: PortfolioData = {
-  name: "ERWIN RILLORTA",
-  role: "Virtual Assistant & IT Specialist",
-  bio: "Results-driven IT Specialist & Executive Virtual Assistant with over 5 years of hands-on experience in IT support, system administration, software development, social media management, graphic design, video editing, and e-commerce operations.",
-  aboutITText1: "I am a dedicated IT Specialist & Systems Developer holding a Bachelor of Science in Information Technology from Universidad de Dagupan. I specialize in system administration, database management (MySQL), Odoo framework module customization, network administration (CCNA certified), and full SDLC software development.",
-  aboutITText2: "From architecting ERP solutions and developing custom technical report systems to configuring IVMS biometrics, Zendesk ticketing, and Helpdesk workflows, I deliver exceptional remote technical support, hardware/software troubleshooting, and high-performance IT solutions.",
+  name: "ERWIN PENULLAR RILLORTA",
+  role: "Full Stack Software Engineer | AI & Automation Developer",
+  bio: "Full Stack Software Engineer and Technical Project Manager with hands-on experience designing, developing, and deploying business systems, SaaS platforms, AI-assisted applications, REST APIs, databases, and automation solutions. Skilled in system architecture, frontend and backend development, database management, REST API integration, AI-assisted development, AI transcription, automation, and cloud deployment.",
+  aboutITText1: "I am a Full Stack Software Engineer and Technical Project Manager with hands-on experience designing, developing, and deploying business systems, SaaS platforms, AI-assisted applications, REST APIs, databases, and automation solutions.",
+  aboutITText2: "My work includes system architecture, frontend and backend development, database management, REST API integration, AI-assisted development, AI transcription, automation, cloud deployment, Agile/Scrum delivery, technical leadership, requirements analysis, and end-to-end software development.",
   aboutVAText1: "I am a versatile Executive Virtual Assistant, Content Creator, and E-commerce Specialist. I help international clients, businesses, and brands in Norway, the US, and the Philippines streamline administrative tasks, expand online reach, and boost revenue across TikTok, YouTube, Shopify, Etsy, and eBay.",
   aboutVAText2: "My expertise spans Social Media Management, Graphic Design (brochures, logos, T-shirt designs), Video Editing (TikTok/YouTube content), workflow automations (Zapier, ChatGPT & Google Sheets AI prompts, Dropbox), content scheduling, SEO, and e-commerce product listings.",
   email: "erwin.rillorta.0330@gmail.com",
@@ -95,18 +95,18 @@ const defaultData: PortfolioData = {
     "NetAcad CCNA Passer"
   ],
   itSkills: [
-    "Odoo Framework",
-    "MySQL (Database)",
-    "PHP / Laravel",
-    "JavaScript / jQuery",
-    "Bootstrap & HTML/CSS",
-    "System Architecture",
-    "IVMS Biometrics Config",
-    "Zendesk / Helpdesk Workflows",
-    "NetAcad CCNA & Cybersecurity",
-    "Hardware & Network Config",
-    "Assembly & Java",
-    "Salesforce"
+    "JavaScript / TypeScript / Python / PHP / Ruby / Java / SQL",
+    "React / Next.js / Vue / HTML & CSS / Tailwind / Bootstrap",
+    "Node.js / FastAPI / Laravel / Spring Boot / RESTful APIs",
+    "Google Gemini / OpenAI / Claude / AI-Assisted Development",
+    "AI Transcription / Inngest / Apify / Zapier / Webhooks",
+    "PostgreSQL / Supabase / MySQL / Database Architecture",
+    "Docker / Vercel / Git / GitHub / GitLab / GitHub Actions",
+    "Jest / React Testing Library / Swagger / API & End-to-End Testing",
+    "ERP / CRM / Odoo / Directus CMS / System Architecture",
+    "Agile / Scrum / SDLC / ClickUp / Technical Leadership",
+    "Requirements Analysis / API Integration / Cloud Deployment",
+    "CI/CD / Third-Party API Integration / Automation"
   ],
   vaSkills: [
     "Social Media Management (TikTok/FB)",
@@ -124,31 +124,34 @@ const defaultData: PortfolioData = {
   ],
   experiences: [
     {
-      role: "Project Manager",
+      role: "Project Manager | Full Stack Software Engineer",
       company: "Vertex Technology Corporation",
       location: "Bonuan Gueset, Dagupan City, Philippines",
-      date: "April 2026 – September 2026",
+      date: "July 2026 – December 2026",
       category: "IT",
       description: [
-        "Lead a team of developers in the end-to-end development of core custom ERP modules, including physical inventory, sales orders, purchasing, serialized tracking, and RFID product integration.",
-        "Manage multiple concurrent software projects utilizing Agile and Scrum methodologies across the full Software Development Life Cycle (SDLC).",
-        "Oversee database architecture, UI/UX implementation, and comprehensive end-to-end testing to ensure seamless system functionality, high performance, and successful deployment.",
-        "Utilize ClickUp and various CRM tools to track project milestones, manage strict resource deadlines, and facilitate cross-functional team collaboration."
+        "Lead software development teams while actively contributing to system architecture, full-stack development, testing, deployment, and technical documentation.",
+        "Lead and develop LinkBridge, an AI-powered recruitment and talent management platform connecting employers, job seekers, and educational institutions.",
+        "Develop AI-assisted candidate-job matching, candidate ranking, applicant analysis, job description generation, skill recommendations, career article generation, and school placement analytics.",
+        "Manage the development of custom ERP modules including physical inventory, sales orders, purchasing, serialized tracking, and RFID product integration.",
+        "Design scalable system architectures, database structures, RESTful APIs, and automated business workflows.",
+        "Oversee UI/UX implementation, system testing, deployment, technical documentation, and cross-functional team coordination.",
+        "Manage concurrent projects using Agile and Scrum methodologies throughout the full Software Development Life Cycle."
       ]
     },
     {
-      role: "Senior Full Stack Web Developer",
+      role: "Full Stack Web Developer",
       company: "Vertex Technology Corporation",
       location: "Bonuan Gueset, Dagupan City, Philippines",
-      date: "July 2025 – May 2026",
+      date: "July 2025 – August 2026",
       category: "IT",
       description: [
         "Architected and developed a custom ERP system encompassing Sales, Inventory, Finance, HR, Attendance, and Service Operations.",
-        "Built scalable ERP web modules using Next.js, React, and TypeScript for Purchase Orders (PO), Accounts Payable (AP), expenses, inventory, and comprehensive dashboards.",
-        "Designed and optimized MySQL databases utilizing normalized schemas, indexes, and relational integrity to ensure high performance and data security.",
-        "Developed and integrated RESTful APIs using PHP and Laravel, ensuring seamless communication across various system components.",
-        "Implemented Directus CMS for flexible data management and deployed web applications on production and shared hosting environments.",
-        "Created financial and operational reports (AP aging, VAT/EWT, stock movement) and built responsive, reusable UI components using Tailwind CSS."
+        "Built scalable ERP web modules using Next.js, React, and TypeScript for Purchase Orders, Accounts Payable, expenses, inventory, and comprehensive dashboards.",
+        "Designed and optimized MySQL databases utilizing normalized schemas, indexes, and relational integrity for performance and data security.",
+        "Developed and integrated RESTful APIs using PHP and Laravel for seamless communication across system components.",
+        "Implemented Directus CMS for flexible data management and deployed web applications in production and shared hosting environments.",
+        "Created financial and operational reports including AP aging, VAT/EWT, stock movement, and responsive reusable UI components using Tailwind CSS."
       ]
     },
     {
@@ -250,6 +253,60 @@ const defaultData: PortfolioData = {
     }
   ],
   projects: [
+    {
+      title: "Instagram Intelligence",
+      description: "An intended AI-powered competitor intelligence workflow that transforms manual Instagram research into automated public-account analysis, content ranking, video transcription, pattern discovery, and research-informed content recommendations.",
+      tags: ["Next.js", "TypeScript", "Supabase", "Inngest", "Apify", "Google Gemini", "Vercel"],
+      category: "AI & Automation",
+      vectorType: "ai-intelligence",
+      imageUrl: "/images/projects/instagram-intelligence-scripts.png",
+      images: [
+        "/images/projects/instagram-intelligence-scripts.png",
+        "/images/projects/instagram-intelligence-videos.png",
+        "/images/projects/instagram-intelligence-accounts.png",
+        "/images/projects/instagram-intelligence-analysis.png"
+      ],
+      featured: true,
+      metrics: ["90-Day Analysis Window", "Top 10 Posts Per Account", "AI Script Recommendations"],
+      features: [
+        "Configure one client account and three to ten competitor accounts",
+        "Collect public Instagram account and post data through Apify",
+        "Rank video posts by views with likes as a fallback metric",
+        "Transcribe video content for AI analysis",
+        "Identify recurring themes, hooks, formats, engagement patterns, and content opportunities",
+        "Generate three content script recommendations based on competitor research",
+        "Use event-driven Inngest workflows for analysis and transcription processing"
+      ],
+      liveUrl: "https://instagram-intelligence-nu.vercel.app/",
+      githubUrl: ""
+    },
+    {
+      title: "LinkBridge",
+      description: "An AI-assisted recruitment and talent intelligence platform designed to integrate candidate matching, recruiter search, applicant analysis, job description generation, school talent discovery, and administrative AI workflows.",
+      tags: ["AI Matching", "Recruiter Search", "Applicant Analysis", "Job Description AI", "Talent Discovery", "Recruitment Workflows"],
+      category: "Talent Intelligence",
+      vectorType: "talent-intelligence",
+      imageUrl: "/images/projects/linkbridge-home.png",
+      images: [
+        "/images/projects/linkbridge-home.png",
+        "/images/projects/linkbridge-jobs.png",
+        "/images/projects/linkbridge-career-advice.png",
+        "/images/projects/linkbridge-signup.png"
+      ],
+      featured: true,
+      metrics: ["Candidate-Job Matching", "Evidence-Based Analysis", "School Talent Discovery"],
+      features: [
+        "Evaluate candidate eligibility and compatibility against job opportunities",
+        "Explain matching decisions with supporting candidate evidence",
+        "Assist recruiter search through relevance improvement and reranking",
+        "Analyze applicants for strengths, qualification gaps, concerns, and interview questions",
+        "Generate and refine job descriptions, responsibilities, requirements, and skills",
+        "Discover students through educational rosters even without individual job-seeker profiles",
+        "Support administrative AI workflows for career articles, role classification, and skill taxonomy"
+      ],
+      liveUrl: "https://linkbridge.ph/",
+      githubUrl: ""
+    },
     {
       title: "MMPA Thai Parts & Accessories - Enterprise ERP System",
       description: "A flagship multi-subsystem enterprise resource planning command center built for motor parts distribution. Features Executive BI & Analytics, Sales Management & POS Hub, MotorERP Supply Chain (SCM), Customer Relations (CRM), and Human Resources (HRM).",
@@ -442,7 +499,57 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
-        return { ...defaultData, ...parsed };
+        const oldProfileValues: Record<string, unknown> = {
+          name: "ERWIN RILLORTA",
+          role: "Virtual Assistant & IT Specialist",
+          bio: "Results-driven IT Specialist & Executive Virtual Assistant with over 5 years of hands-on experience in IT support, system administration, software development, social media management, graphic design, video editing, and e-commerce operations.",
+          aboutITText1: "I am a dedicated IT Specialist & Systems Developer holding a Bachelor of Science in Information Technology from Universidad de Dagupan. I specialize in system administration, database management (MySQL), Odoo framework module customization, network administration (CCNA certified), and full SDLC software development.",
+          aboutITText2: "From architecting ERP solutions and developing custom technical report systems to configuring IVMS biometrics, Zendesk ticketing, and Helpdesk workflows, I deliver exceptional remote technical support, hardware/software troubleshooting, and high-performance IT solutions.",
+        };
+        const migratedProfile = { ...parsed };
+        Object.entries(oldProfileValues).forEach(([key, oldValue]) => {
+          if (parsed[key] === oldValue) {
+            migratedProfile[key] = defaultData[key as keyof PortfolioData];
+          }
+        });
+        const oldItSkills = [
+          "Odoo Framework", "MySQL (Database)", "PHP / Laravel", "JavaScript / jQuery",
+          "Bootstrap & HTML/CSS", "System Architecture", "IVMS Biometrics Config",
+          "Zendesk / Helpdesk Workflows", "NetAcad CCNA & Cybersecurity",
+          "Hardware & Network Config", "Assembly & Java", "Salesforce",
+        ];
+        if (JSON.stringify(parsed.itSkills) === JSON.stringify(oldItSkills)) {
+          migratedProfile.itSkills = defaultData.itSkills;
+        }
+        const hasOldVertexExperience = Array.isArray(parsed.experiences) && parsed.experiences.some(
+          (experience: Experience) =>
+            (experience.role === "Project Manager" && experience.date === "April 2026 – September 2026") ||
+            (experience.role === "Senior Full Stack Web Developer" && experience.date === "July 2025 – May 2026"),
+        );
+        if (hasOldVertexExperience) {
+          migratedProfile.experiences = defaultData.experiences;
+        }
+        const parsedProjects = Array.isArray(parsed.projects) ? parsed.projects : [];
+        const requiredProjects = defaultData.projects.filter(
+          (project) => project.title === 'Instagram Intelligence' || project.title === 'LinkBridge',
+        );
+        const projects = [
+          ...requiredProjects.filter(
+            (required) => !parsedProjects.some((project: Project) => project.title === required.title),
+          ),
+          ...parsedProjects.map((project: Project) => {
+            const required = requiredProjects.find((item) => item.title === project.title);
+            return required
+              ? {
+                  ...project,
+                  liveUrl: required.liveUrl,
+                  imageUrl: required.imageUrl,
+                  images: required.images,
+                }
+              : project;
+          }),
+        ];
+        return { ...defaultData, ...migratedProfile, projects };
       } catch {
         console.error("Failed to parse portfolio data");
       }

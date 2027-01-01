@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ShieldAlert, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface ProjectVectorProps {
-  type?: 'divi-erp' | 'field-management' | 'vos-sync' | 'industrial-distribution' | 'mmpa-erp' | string;
+  type?: 'divi-erp' | 'field-management' | 'vos-sync' | 'industrial-distribution' | 'mmpa-erp' | 'ai-intelligence' | 'talent-intelligence' | string;
   className?: string;
   imageUrl?: string;
   images?: string[];
@@ -285,6 +285,50 @@ export const ProjectVectorGraphics: React.FC<ProjectVectorProps> = ({
             <path d="M100 82H130M190 82H220" stroke="#8B5CF6" strokeWidth="2" strokeDasharray="4 2" />
 
             <text x="160" y="148" textAnchor="middle" fill="#8B5CF6" fontSize="10" fontWeight="800" letterSpacing="1.5">MMPA MULTI-TENANT MATRIX</text>
+          </svg>
+        </div>
+      );
+
+    case 'ai-intelligence':
+      return (
+        <div className={`relative flex items-center justify-center bg-slate-950/80 rounded-2xl overflow-hidden border border-fuchsia-500/20 group-hover:border-fuchsia-500/50 transition-all ${className}`}>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(217,70,239,0.15),transparent_70%)]" />
+          <svg className="w-full h-full p-4 relative z-10" viewBox="0 0 320 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="80" r="48" stroke="#D946EF" strokeOpacity="0.25" strokeDasharray="5 5" />
+            <circle cx="160" cy="80" r="28" fill="#090D16" stroke="#D946EF" strokeWidth="1.5" />
+            <path d="M151 80L157 86L169 72" stroke="#D946EF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            <rect x="25" y="38" width="70" height="38" rx="8" fill="#090D16" stroke="#3B82F6" strokeWidth="1.5" />
+            <rect x="225" y="38" width="70" height="38" rx="8" fill="#090D16" stroke="#06B6D4" strokeWidth="1.5" />
+            <rect x="25" y="92" width="70" height="38" rx="8" fill="#090D16" stroke="#8B5CF6" strokeWidth="1.5" />
+            <rect x="225" y="92" width="70" height="38" rx="8" fill="#090D16" stroke="#EC4899" strokeWidth="1.5" />
+            <path d="M95 57H132M188 57H225M95 111H132M188 111H225" stroke="#D946EF" strokeWidth="1.5" strokeDasharray="4 3" />
+            <text x="60" y="61" textAnchor="middle" fill="#60A5FA" fontSize="8" fontWeight="700">APIFY DATA</text>
+            <text x="260" y="61" textAnchor="middle" fill="#22D3EE" fontSize="8" fontWeight="700">GEMINI AI</text>
+            <text x="60" y="115" textAnchor="middle" fill="#A78BFA" fontSize="8" fontWeight="700">INNGEST</text>
+            <text x="260" y="115" textAnchor="middle" fill="#F472B6" fontSize="8" fontWeight="700">SUPABASE</text>
+            <text x="160" y="148" textAnchor="middle" fill="#D946EF" fontSize="10" fontWeight="800" letterSpacing="1.5">AI COMPETITOR INTELLIGENCE</text>
+          </svg>
+        </div>
+      );
+
+    case 'talent-intelligence':
+      return (
+        <div className={`relative flex items-center justify-center bg-slate-950/80 rounded-2xl overflow-hidden border border-cyan-500/20 group-hover:border-cyan-500/50 transition-all ${className}`}>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(34,211,238,0.15),transparent_70%)]" />
+          <svg className="w-full h-full p-4 relative z-10" viewBox="0 0 320 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="80" r="48" fill="#090D16" stroke="#22D3EE" strokeWidth="1.5" />
+            <circle cx="160" cy="68" r="13" fill="#22D3EE" fillOpacity="0.7" />
+            <path d="M138 103C138 90 147 84 160 84C173 84 182 90 182 103" fill="#22D3EE" fillOpacity="0.35" stroke="#22D3EE" />
+            <circle cx="55" cy="45" r="18" fill="#090D16" stroke="#3B82F6" />
+            <circle cx="265" cy="45" r="18" fill="#090D16" stroke="#8B5CF6" />
+            <circle cx="55" cy="115" r="18" fill="#090D16" stroke="#EC4899" />
+            <circle cx="265" cy="115" r="18" fill="#090D16" stroke="#10B981" />
+            <path d="M73 52L112 68M247 52L208 68M73 108L112 92M247 108L208 92" stroke="#22D3EE" strokeOpacity="0.5" strokeWidth="1.5" strokeDasharray="4 3" />
+            <text x="55" y="49" textAnchor="middle" fill="#60A5FA" fontSize="7" fontWeight="700">CANDIDATE</text>
+            <text x="265" y="49" textAnchor="middle" fill="#A78BFA" fontSize="7" fontWeight="700">JOB</text>
+            <text x="55" y="119" textAnchor="middle" fill="#F472B6" fontSize="7" fontWeight="700">SCHOOL</text>
+            <text x="265" y="119" textAnchor="middle" fill="#34D399" fontSize="7" fontWeight="700">RECRUITER</text>
+            <text x="160" y="148" textAnchor="middle" fill="#22D3EE" fontSize="10" fontWeight="800" letterSpacing="1.5">AI TALENT INTELLIGENCE</text>
           </svg>
         </div>
       );
